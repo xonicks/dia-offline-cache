@@ -1,0 +1,21 @@
+# Local user cache and runtime logs (never commit personal data!)
+mock_cache.json
+mock_cache.json.tmp
+*.log
+
+# Locally generated TLS certificates and private keys
+*.pem
+*.key
+*.pfx
+*.crt
+*.cer
+
+# Hosts backup and embedded Python runtime
+hosts.bak
+python/
+
+# Python bytecode and OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
