@@ -118,3 +118,7 @@
 | `uninstall.bat` | Лаунчер удаления с запросом прав администратора через UAC |
 | `uninstall.ps1` | PowerShell-скрипт полного удаления задачи, сертификата, записей `hosts` и папки `C:\DiaMock` |
 | `.gitignore` | Список исключений Git для защиты от коммита личного кэша, ключей и логов |
+
+---
+
+**Авторы:** [@xonicks](https://github.com/xonicks) совмеcтно с **Google Antigravity**.
